@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="system-ui, sans-serif">
+<rect width="720" height="380" fill="#fcfcfb"/>
+<text x="70.0" y="24.0" font-size="16" font-weight="600" text-anchor="start" fill="#0b0b0b">getMark throughput by concurrent clients</text>
+<text x="70.0" y="42.0" font-size="12" font-weight="400" text-anchor="start" fill="#52514e">Server in its own process, loopback RMI</text>
+<line x1="70" x2="570" y1="324.0" y2="324.0" stroke="#e4e3df"/>
+<text x="62.0" y="328.0" font-size="11" font-weight="400" text-anchor="end" fill="#52514e">0</text>
+<line x1="70" x2="570" y1="260.5" y2="260.5" stroke="#e4e3df"/>
+<text x="62.0" y="264.5" font-size="11" font-weight="400" text-anchor="end" fill="#52514e">25000</text>
+<line x1="70" x2="570" y1="197.0" y2="197.0" stroke="#e4e3df"/>
+<text x="62.0" y="201.0" font-size="11" font-weight="400" text-anchor="end" fill="#52514e">50000</text>
+<line x1="70" x2="570" y1="133.5" y2="133.5" stroke="#e4e3df"/>
+<text x="62.0" y="137.5" font-size="11" font-weight="400" text-anchor="end" fill="#52514e">75000</text>
+<line x1="70" x2="570" y1="70.0" y2="70.0" stroke="#e4e3df"/>
+<text x="62.0" y="74.0" font-size="11" font-weight="400" text-anchor="end" fill="#52514e">100000</text>
+<text x="120.0" y="342.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">1</text>
+<text x="220.0" y="342.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">5</text>
+<text x="320.0" y="342.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">10</text>
+<text x="420.0" y="342.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">25</text>
+<text x="520.0" y="342.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">50</text>
+<text x="320.0" y="366.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">Concurrent client threads</text>
+<text transform="translate(16 197.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#52514e">Requests per second</text>
+<polyline points="120.0,303.5 220.0,192.7 320.0,160.5 420.0,156.6 520.0,165.0" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray=""/>
+<circle cx="120.0" cy="303.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>getMark, 1: 8068.8</title></circle>
+<circle cx="220.0" cy="192.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>getMark, 5: 51693.7</title></circle>
+<circle cx="320.0" cy="160.5" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>getMark, 10: 64370</title></circle>
+<circle cx="420.0" cy="156.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>getMark, 25: 65895.1</title></circle>
+<circle cx="520.0" cy="165.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>getMark, 50: 62596.3</title></circle>
+<line x1="584" x2="608" y1="78" y2="78" stroke="#2a78d6" stroke-width="2" stroke-dasharray=""/>
+<text x="614.0" y="82.0" font-size="12" font-weight="400" text-anchor="start" fill="#0b0b0b">getMark</text>
+</svg>

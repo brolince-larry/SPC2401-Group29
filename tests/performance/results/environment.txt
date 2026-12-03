@@ -1,0 +1,7 @@
+Date: 2026-11-29T16:05:21+03:00
+OS: Linux 7.0.0-43-generic
+CPU: Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz, 8 logical cores
+RAM: 14Gi
+Java: openjdk version "21.0.13.1" 2026-11-17
+Load average before run: 3.43 4.64 3.76
+Network: loopback only (client and server on one machine)
