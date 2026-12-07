@@ -1,0 +1,14 @@
+====================================
+KYU Campus Grade RMI Server Started
+Registry: 127.0.0.1:1099
+Service: GradeService (port 1100)
+Accounts registered: 4
+Notifier threads: 20, subscription lease: 86400 s
+Press Ctrl+C to stop.
+====================================
+Nov 30, 2026 2:49:06 PM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC 2401; notifications queued: 0
+Nov 30, 2026 3:25:08 PM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC 2401; notifications queued: 1
+Nov 30, 2026 3:25:08 PM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student KYU001 about SPC 2401

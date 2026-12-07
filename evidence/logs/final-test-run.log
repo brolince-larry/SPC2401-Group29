@@ -1,0 +1,519 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mcom.kyu:kyu-campus-grade[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding KYUCampusGrade 1.0.0-SNAPSHOT[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.2.0:clean[m [1m(default-clean)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/tech/university-projects/KYUCampusGrade/SPC2401-Group29/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/tech/university-projects/KYUCampusGrade/SPC2401-Group29/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:compile[m [1m(default-compile)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 20 source files with javac [debug release 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/tech/university-projects/KYUCampusGrade/SPC2401-Group29/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 12 source files with javac [debug release 21] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire:3.5.2:test[m [1m(default-test)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running com.kyu.campusgrade.integration.[1mDistributedSystemTest[m
+CONCURRENCY: 25 clients, 1000 writes and 500 reads, 0 lost, 2014 ms
+MID-CALL STOP: stored before the stop, client told outcome unknown, mark and session gone after restart
+DELAY: 300 ms each way, submit took 1259 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.09 s -- in com.kyu.campusgrade.integration.[1mDistributedSystemTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mGradeServiceImplTest[m
+Nov 30, 2026 8:18:18 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 0
+Nov 30, 2026 8:18:23 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Access denied for user 'student': You are not authorized to submit marks.
+Nov 30, 2026 8:18:27 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 1
+Nov 30, 2026 8:18:27 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student 19675 about SPC2401
+Nov 30, 2026 8:18:30 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Access denied for user 'student': You are not authorized to view these marks.
+Nov 30, 2026 8:18:34 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Access denied for user 'student': You are not authorized to publish marks.
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.52 s -- in com.kyu.campusgrade.server.[1mGradeServiceImplTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mMarkStoreTest[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.kyu.campusgrade.server.[1mMarkStoreTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mNotificationSubscriptionTest[m
+Nov 30, 2026 8:18:35 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 0
+Nov 30, 2026 8:18:37 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Access denied for user 'student': You are not authorized to subscribe for this student.
+Nov 30, 2026 8:18:38 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Access denied for user 'student': You are not authorized to subscribe for this student.
+Nov 30, 2026 8:18:39 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 1
+Nov 30, 2026 8:18:39 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student 19675 about SPC2401
+Nov 30, 2026 8:18:40 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 1
+Nov 30, 2026 8:18:40 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student 19675 about SPC2401
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.993 s -- in com.kyu.campusgrade.server.[1mNotificationSubscriptionTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mReliabilityTest[m
+Nov 30, 2026 8:18:45 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 1
+Nov 30, 2026 8:18:45 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student KYU001 about SPC2401
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m4[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.492 s -- in com.kyu.campusgrade.server.[1mReliabilityTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mAuthenticationServiceTest[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.147 s -- in com.kyu.campusgrade.server.[1mAuthenticationServiceTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mAuthorizationServiceTest[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.kyu.campusgrade.server.[1mAuthorizationServiceTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mNotificationServiceTest[m
+Nov 30, 2026 8:18:49 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Lease expired for student SLEEPER
+Nov 30, 2026 8:18:49 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student AWAKE about SPC2401
+Nov 30, 2026 8:18:49 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S1 about SPC2401
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Published SPC2401; notifications queued: 1
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student KYU001 about SPC2401
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S1 about SPC2401
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student ALIVE about SPC2401
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Callback to student DEAD failed (RemoteException); subscription removed.
+Nov 30, 2026 8:18:50 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Callback to student BROKEN failed (IllegalStateException); subscription removed.
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student SLOW about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S40 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S42 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S41 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S43 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S44 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S46 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S45 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S48 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S47 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S49 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S51 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S50 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S53 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S52 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S55 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S54 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S57 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S56 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S59 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S58 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S0 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S1 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S2 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S3 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S4 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S5 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S6 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S7 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S8 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S61 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S64 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S63 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S66 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S65 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S9 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S60 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S69 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S62 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S68 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S67 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S71 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S70 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S73 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S72 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S75 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S74 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S77 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S76 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S79 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S78 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S80 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S82 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S81 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S84 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S83 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S86 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S89 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S85 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S88 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S87 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S100 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S101 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S91 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S90 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S93 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S92 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S95 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S94 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S97 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S96 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S117 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S99 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S98 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S119 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S118 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S115 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S116 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S113 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S114 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S122 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S123 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S120 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S121 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S107 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S108 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S109 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S106 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S104 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S105 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S102 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S103 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S111 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S112 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S110 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S139 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S137 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S138 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S135 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S136 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S144 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S145 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S142 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S143 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S140 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S141 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S128 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S129 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S126 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S133 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S127 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S131 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S132 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S130 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S159 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S124 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S158 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S125 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S134 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S157 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S165 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S162 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S166 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S167 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S164 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S148 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S163 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S160 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S147 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S155 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S156 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S153 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S154 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S151 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S161 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S149 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S146 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S152 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S150 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S188 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S179 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S180 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S181 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S184 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S185 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S182 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S183 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S189 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S186 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S187 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S168 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S169 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S13 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S12 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S170 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S11 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S10 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S177 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S16 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S178 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S15 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S14 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S17 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S19 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S175 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S18 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S176 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S173 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S174 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S171 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S21 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S24 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S23 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S172 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S20 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S22 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S26 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S25 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S28 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S191 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S30 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S192 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S33 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S32 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S190 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S35 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S27 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S29 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S31 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S34 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S37 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S36 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S39 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S198 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S195 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S196 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S193 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S194 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S199 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S38 about SPC2401
+Nov 30, 2026 8:18:51 AM com.kyu.campusgrade.common.FailureLog info
+INFO: Notified student S197 about SPC2401
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.314 s -- in com.kyu.campusgrade.server.[1mNotificationServiceTest[m
+[[1;34mINFO[m] Running com.kyu.campusgrade.server.[1mGradeServiceAuthenticationTest[m
+Nov 30, 2026 8:18:53 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Failed login for user 'unknown'
+Nov 30, 2026 8:18:55 AM com.kyu.campusgrade.common.FailureLog warn
+WARNING: Failed login for user 'admin'
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m6[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.518 s -- in com.kyu.campusgrade.server.[1mGradeServiceAuthenticationTest[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 71, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjar:3.4.2:jar[m [1m(default-jar)[m @ [36mkyu-campus-grade[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/tech/university-projects/KYUCampusGrade/SPC2401-Group29/target/kyu-campus-grade.jar
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:11 min
+[[1;34mINFO[m] Finished at: 2026-11-30T08:18:56+03:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
